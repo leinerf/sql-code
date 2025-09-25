@@ -24,3 +24,6 @@ insert into orders (id, items, total_price) values
 ;
 
 select * from orders;
+
+drop table users;
+drop table orders;
